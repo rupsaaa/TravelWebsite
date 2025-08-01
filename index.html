@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+     <!-- Loader -->
+     <div id="loader" class="loader">
+        
+        <h1><i class="fas fa-globe-americas"></i>TravelExplorer</h1>
+    </div>
+    <!-- Sidebar Navigation -->
+    <div id="sidebar">
+        <div class="sidebar-header text-center">
+            <h3><i class="fas fa-globe-americas"></i> TravelExplorer</h3>
+            <p  style="color:white;font-family:sans-serif;">Discover Your Next Adventure</p>
+        </div>
+        <div class="sidebar-menu">
+            <a href="#" class="active" data-section="home"><i class="fas fa-home"></i> Home</a>
+            <a href="#" data-section="about"><i class="fas fa-info-circle"></i> About Us</a>
+            <a href="#" data-section="search"><i class="fas fa-search"></i> Search</a>
+            <a href="#" data-section="login"><i class="fas fa-sign-in-alt"></i> Login</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Home Section -->
+        <div id="home" class="page-section active">
+            <!-- Hero Carousel -->
+            <div id="travelCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel" data-bs-interval="3000">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2fa2ec0f-efbe-4aaa-9ebe-0aef3e73bbcf.png" class="d-block w-100" alt="Beautiful tropical beach with palm trees and crystal clear water">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h3>Tropical Paradise</h3>
+                            <p>Experience the most beautiful beaches in the world</p>
+                            <button class="btn btn-primary">Explore Now</button>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e05bc00c-955a-4df8-8384-4372dbe89271.png" class="d-block w-100" alt="Majestic mountain range with snow-covered peaks under blue sky">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h3>Mountain Adventures</h3>
+                            <p>Challenge yourself with breathtaking hikes</p>
+                            <button class="btn btn-primary">Explore Now</button>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/abe50925-39b5-4f34-9988-a6d193695532.png" class="d-block w-100" alt="Vibrant city skyline at night with illuminated skyscrapers">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h3>City Escapes</h3>
+                            <p>Discover the world's most exciting urban destinations</p>
+                            <button class="btn btn-primary">Explore Now</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#travelCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#travelCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+
+            <!-- Popular Destinations -->
+            <h3 class="mb-4">Popular Destinations</h3>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="destination-card">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a3f54062-7cb9-452d-a9f9-f083d1da262a.png" class="card-img-top" alt="Santorini Greece with whitewashed buildings and blue domes overlooking the sea">
+                        <div class="card-img-overlay">
+                            <h5>Santorini, Greece</h5>
+                            <p class="card-text">Whitewashed buildings and stunning sunsets</p>
+                            <button class="btn btn-sm btn-primary">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="destination-card">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6ef5c86b-e1e8-496c-a226-0afa4f3773f4.png" class="card-img-top" alt="Kyoto Japan with cherry blossoms and historic temples">
+                        <div class="card-img-overlay">
+                            <h5>Kyoto, Japan</h5>
+                            <p class="card-text">Ancient temples and cherry blossoms</p>
+                            <button class="btn btn-sm btn-primary">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="destination-card">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d1c1b372-beb5-4b43-9999-810d617355e6.png" class="card-img-top" alt="Bali Indonesia with lush jungles and traditional Balinese architecture">
+                        <div class="card-img-overlay">
+                            <h5>Bali, Indonesia</h5>
+                            <p class="card-text">Lush jungles and spiritual retreats</p>
+                            <button class="btn btn-sm btn-primary">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Us Section -->
+        <div id="about" class="page-section">
+            <h2>About TravelExplorer</h2>
+            <div class="row mt-4">
+                <div class="col-md-6">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3503b419-81a5-4891-ab07-b95693f37150.png" class="img-fluid rounded mb-3" alt="Travel team working together in an office with maps and travel guides">
+                   
+                </div>
+                <div class="col-md-6">
+                    <h4>Our Story</h4>
+                    <p>Founded in 2010, TravelExplorer began as a small team of passionate travelers with a dream to make exploring the world easier and more accessible for everyone. What started as a blog sharing travel tips has grown into a comprehensive travel service helping thousands of adventurers each year.</p>
+                    <h4>Our Mission</h4>
+                    <p>We believe travel has the power to change lives. Our mission is to inspire and enable people to experience the world, connect with different cultures, and create unforgettable memories.</p>
+                    <h4 class="mt-4">Why Choose Us?</h4>
+                    <ul>
+                        <li>Expert-curated travel experiences</li>
+                        <li>24/7 customer support</li>
+                        <li>Competitive pricing with price-match guarantee</li>
+                        <li>Responsible and sustainable travel options</li>
+                        <li>Local guides for authentic experiences</li>
+                    </ul>
+                    <h4 class="mt-4">Contact Us</h4>
+                    <div class="contact-details mt-3">
+                        <p><i class="fas fa-phone me-2"></i> Phone: +1 (555) 123-4567</p>
+                        <p><i class="fas fa-envelope me-2"></i> Email: info@travelexplorer.com</p>
+                        <div class="social-media mt-3">
+                            <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="me-3"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                        </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Search Section -->
+        <div id="search" class="page-section">
+            <h2>Find Your Perfect Trip</h2>
+            <div class="search-box">
+                <div class="mb-3">
+                    <label class="form-label">Destination</label>
+                    <input type="text" class="form-control" placeholder="Where do you want to go?">
+                </div>
+                <div class="row">
+                    <div class="col-md-3 mb-3">
+                        <label class="form-label">Check-in</label>
+                        <input type="date" class="form-control">
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <label class="form-label">Check-out</label>
+                        <input type="date" class="form-control">
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <label class="form-label">Travelers</label>
+                        <select class="form-select">
+                            <option>1 Traveler</option>
+                            <option>2 Travelers</option>
+                            <option>3 Travelers</option>
+                            <option>4+ Travelers</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3 mb-3 d-flex align-items-end">
+                        <button class="btn btn-primary w-100">Search</button>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="mt-4">Search Results</h3>
+            <div class="destination-card mb-3">
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/699d3ad2-7024-4e3d-9af9-00bcf5d84cc2.png" class="img-fluid rounded-start" alt="Paris France with Eiffel Tower and Seine River at golden hour">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between">
+                                <h5 class="card-title">Paris Getaway</h5>
+                                <span class="text-success fw-bold">$1,299</span>
+                            </div>
+                            <p class="card-text">5-day tour of Paris including visits to the Eiffel Tower, Louvre Museum, and Seine River cruise.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">June 10-15, 2023</small>
+                                <button class="btn btn-sm btn-outline-primary">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Login Section -->
+<div id="login" class="page-section">
+    <div class="form-container position-relative">
+        <!-- Login Form -->
+        <div class="login-form form-slide form-login active">
+            <h2 class="text-center mb-4">Welcome Back</h2>
+            <div class="mb-3">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-control" placeholder="enter your email">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Password</label>
+                <input type="password" class="form-control" placeholder="enter your password">
+            </div>
+            <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="remember">
+                <label class="form-check-label" for="remember">Remember me</label>
+            </div>
+            <button class="btn btn-primary w-100 mb-3">Login</button>
+            <div class="text-center">
+                <a href="#">Forgot password?</a> | 
+                <a href="#" id="show-signup">Create account</a>
+            </div>
+            <hr>
+            <p class="text-center">Or login with</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#" class="btn btn-outline-primary"><i class="fa-brands fa-google"></i> </a>
+                <a href="#" class="btn btn-outline-primary"><i class="fa-brands fa-facebook-f"></i> </a>
+                <a href="#" class="btn btn-outline-primary"><i class="fa-brands fa-twitter"></i> </a>
+            </div>
+        </div>
+
+        <!-- Sign Up Form -->
+        <div class="login-form form-slide form-signup">
+            <h2 class="text-center mb-4">Create Account</h2>
+            <div class="mb-3">
+                <label class="form-label">Full Name</label>
+                <input type="text" class="form-control" placeholder="Enter your name">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-control" placeholder="Enter your email">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Password</label>
+                <input type="password" class="form-control" placeholder="Create a password">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Confirm Password</label>
+                <input type="password" class="form-control" placeholder="Confirm password">
+            </div>
+            <button class="btn btn-primary w-100 mb-3">Sign Up</button>
+            <div class="text-center">
+                <a href="#" id="show-login">Already have an account? Login</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+    </div>
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>  
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

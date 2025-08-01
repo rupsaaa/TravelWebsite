@@ -1,0 +1,269 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    padding-left: 250px;
+    transition: padding-left 0.3s ease;
+    
+}
+
+/* Sidebar styling */
+#sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 100vh;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    z-index: 1000;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-header {
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.sidebar-menu {
+    padding: 20px 0;
+}
+
+.sidebar-menu a {
+    display: block;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    transition: all 0.3s;
+    border-left: 4px solid transparent;
+}
+
+.sidebar-menu a:hover, .sidebar-menu a.active {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-left: 4px solid #00b4d8;
+    transform: translateX(5px);
+}
+
+.sidebar-menu a i {
+    margin-right: 10px;
+    width: 20px;
+    text-align: center;
+}
+
+/* Main content */
+.main-content {
+    padding: 0;
+}
+
+/* Carousel styling */
+.hero-carousel {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    height: 95vh;
+    max-height: 95vh;
+    
+}
+.hero-carousel .carousel-item img {
+    height: 95vh;
+    object-fit: cover;
+}
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 10px;
+    bottom: 50px;
+    left: 50px;
+    right: auto;
+    width: 40%;
+    text-align: left;
+}
+
+.carousel-caption h3 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.carousel-control-prev, .carousel-control-next {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.carousel-indicators {
+    bottom: 20px;
+}
+
+/* Destination cards */
+.destination-card {
+    
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.destination-card:hover {
+    transform: translateY(-10px);
+}
+
+.card-img-overlay {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+    display: flex;
+    color:white;
+    flex-direction: column;
+    justify-content: flex-end;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.destination-card:hover .card-img-overlay {
+    opacity: 1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 850px) {
+    .hero-carousel {
+        height: 40vh;
+        max-height: 40vh;
+    }
+
+    .hero-carousel .carousel-item img {
+        height: 40vh;
+    }
+    
+    body {
+        padding-left: 0;
+    }
+    #sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+    .sidebar-menu {
+        display: flex;
+        padding: 0;
+    }
+    .sidebar-menu a {
+        padding: 15px;
+        flex-grow: 1;
+        text-align: center;
+        border-left: none;
+        border-bottom: 4px solid transparent;
+    }
+    .sidebar-menu a:hover, .sidebar-menu a.active {
+        border-left: none;
+        border-bottom: 4px solid #00b4d8;
+        transform: translateY(5px);
+    }
+    .sidebar-menu a i {
+        display: block;
+        margin: 0 auto 5px;
+    }
+}
+
+/* Page sections */
+.page-section {
+    display: none;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+
+.page-section.active {
+    display: block;
+}
+
+/* Login form */
+.login-form {
+    max-width: 700px;
+    width: 90%;
+    height:100vh;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Search box */
+.search-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+/* Login slider */
+.form-container {
+    position: relative;
+    max-width: 500px;
+    margin: 0 auto;
+    height: 100vh; /* Fills full viewport */
+    display: flex;
+    align-items: center; /* Vertically center form inside */
+    justify-content: center; /* Horizontally center form inside */
+    overflow: hidden;
+}
+
+.form-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    transition: transform 0.5s ease-in-out;
+    opacity: 0;
+    z-index: 1;
+}
+
+.form-slide.active {
+    opacity: 1;
+    position: relative;
+    z-index: 2;
+    transform: translateX(0%);
+}
+
+.form-login {
+    transform: translateX(-100%);
+}
+
+.form-signup {
+    transform: translateX(100%);
+}
+
+.form-slide.active.form-signup {
+    transform: translateX(0%);
+}
+
+
+/* Loader styling */
+.loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient( 177.6deg,  rgba(20,0,113,1) 15.3%, rgba(1,0,62,1) 91.3% ); /* Blue shade background */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem; /* Adjust font size as needed */
+    z-index: 9999; /* Ensure it covers everything */
+    opacity: 1;
+    transition: opacity 0.5s ease;
+}
+.loader h1 {
+    animation: fadeInOut 3s ease-in-out infinite; /* Animation for loader text */
+}
+@keyframes fadeInOut {
+    0%, 100% { opacity: 0; }
+    50% { opacity: 1; }
+}
